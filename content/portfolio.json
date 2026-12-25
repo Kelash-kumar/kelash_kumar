@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-12-25",
+    "language": "en",
+    "note": "null means the detail is still missing. Hide the matching element on the site until it is filled in."
+  },
+  "seo": {
+    "title": "Kelash Kumar | Full-Stack AI Engineer",
+    "description": "Full-Stack AI Engineer building AI chatbots, RAG systems, CRMs and real-time web platforms with TypeScript, React, Next.js and NestJS.",
+    "keywords": ["Kelash Kumar", "Full-Stack AI Engineer", "AI Chatbot Developer", "RAG", "LLM Integration", "OpenAI Integration", "NestJS", "Next.js", "React", "TypeScript"],
+    "siteUrl": "",
+    "ogImage": null
+  },
+  "profile": {
+    "name": "Kelash Kumar",
+    "firstName": "Kelash",
+    "lastName": "Kumar",
+    "title": "Full-Stack AI Engineer",
+    "location": { "city": "Karachi", "country": "Pakistan" },
+    "workMode": "Remote",
+    "photo": null,
+    "resumeUrl": null,
+    "availability": "I available to help or join individual or company"
+  },
+  "contact": {
+    "email": "kelash.raisal@gmail.com",
+    "phone": { "display": "+92 308 182 5757", "href": "tel:+923081825757", "showOnSite": true }
+  },
+  "socials": [
+    { "name": "GitHub", "label": "Kelash-kumar", "url": "https://github.com/Kelash-kumar", "icon": "github" },
+    { "name": "LinkedIn", "label": "kelash-kumar-47245a255", "url": "https://www.linkedin.com/in/kelash-kumar-47245a255", "icon": "linkedin" },
+    { "name": "Email", "label": "kelash.raisal@gmail.com", "url": "mailto:kelash.raisal@gmail.com", "icon": "mail" }
+  ],
+  "navigation": [
+    { "label": "Work", "href": "#work" },
+    { "label": "About", "href": "#about" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "Skills", "href": "#skills" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Full-Stack AI Engineer",
+    "headline": "I build AI products that work in real businesses.",
+    "subheadline": "From database design to deployment: AI chatbots, RAG systems, CRMs and real-time platforms.",
+    "rotatingWords": ["AI chatbots", "RAG systems", "CRM platforms", "real-time dashboards"],
+    "primaryCta": { "label": "See my work", "href": "#work" },
+    "secondaryCta": { "label": "Contact me", "href": "#contact" }
+  },
+  "about": {
+    "heading": "About me",
+    "short": "Full-Stack AI Engineer with 2+ years of full-time remote experience at a US company.",
+    "paragraphs": [
+      "I am a Full-Stack AI Engineer with 2+ years of full-time remote experience at a US company, building CRM systems, real-time dashboards and web platforms with React, Next.js, Node.js and TypeScript.",
+      "I designed and built a multi-brand AI chatbot platform on my own. It covers LLM integration across 8 providers, retrieval-augmented generation (RAG), AI lead scoring, human handoff and usage cost control.",
+      "I am comfortable owning a product from database design to deployment."
+    ]
+  },
+  "stats": [
+    { "value": 2, "suffix": "+", "label": "Years of full-time remote experience" },
+    { "value": 8, "suffix": "", "label": "AI providers integrated in one platform" },
+    { "value": 80, "prefix": "~", "suffix": "%", "label": "Less manual reporting time" },
+    { "value": 50, "suffix": "+", "label": "Reusable UI components built" }
+  ],
+  "services": [
+    { "title": "AI Chatbots and RAG", "description": "Chatbots that answer from your own website, files and Q&A, and show their sources." },
+    { "title": "LLM Integration", "description": "OpenAI, Claude, Gemini and other models connected to your product, with cost tracking and limits." },
+    { "title": "Full-Stack Web Apps", "description": "CRMs, dashboards and SaaS platforms built with React, Next.js, Node.js and NestJS." },
+    { "title": "Automation and Integrations", "description": "Third-party API sync, background jobs, and automated emails and reports." }
+  ],
+  "skills": [
+    { "category": "AI Engineering", "featured": true, "items": ["OpenAI API Integration", "LLM Integration", "RAG", "Knowledge Base Pipelines", "Text Chunking", "Prompt Engineering", "Structured Output Validation", "Prompt Injection Defense", "Token and Cost Tracking"] },
+    { "category": "AI Providers and Tools", "featured": true, "items": ["OpenAI", "Anthropic Claude", "Google Gemini", "xAI Grok", "Mistral", "DeepSeek", "Groq", "Cohere", "Vercel AI SDK", "Claude Code", "OpenAI Codex"] },
+    { "category": "Languages", "featured": false, "items": ["TypeScript", "JavaScript (ES6+)", "Python", "SQL"] },
+    { "category": "Frontend", "featured": true, "items": ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS", "Material UI", "Highcharts", "Vite"] },
+    { "category": "Backend", "featured": true, "items": ["Node.js", "NestJS", "Express.js", "FastAPI", "REST APIs", "Socket.IO (WebSockets)", "JWT", "Role-Based Access Control"] },
+    { "category": "Queues and Background Jobs", "featured": false, "items": ["Redis", "BullMQ", "Node-Cron", "Job Scheduling", "Retries and Failure Recovery"] },
+    { "category": "Databases and ORMs", "featured": false, "items": ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Supabase", "TypeORM", "Sequelize", "Prisma"] },
+    { "category": "Cloud and DevOps", "featured": false, "items": ["AWS EC2", "Docker", "Docker Compose", "GitHub Actions", "CI/CD", "Git"] },
+    { "category": "Integrations", "featured": false, "items": ["GoHighLevel API", "Google Analytics 4", "Google Tag Manager", "Postman", "Jira"] }
+  ],
+  "experience": [
+    {
+      "id": "intellishare",
+      "company": "Intellishare LLC",
+      "companyUrl": "https://intellishare.ai/",
+      "role": "Junior Software Engineer",
+      "employmentType": "Full-time",
+      "location": "United States",
+      "workMode": "Remote",
+      "startDate": "2024-07",
+      "endDate": "2026-10",
+      "current": false,
+      "displayDate": "Jul 2024 - Oct 2026",
+      "summary": "Built and maintained three products: the StayShare CRM, the Intellishare company website and an NSE trading platform.",
+      "highlights": [
+        "Developed REST APIs and backend services with secure login and role-based access for admins, sales teams and property users.",
+        "Built booking workflows, live availability tracking and calendar sync used across 3+ resort properties.",
+        "Cut manual reporting time by about 80% with sales dashboards and one-click PDF and Excel exports.",
+        "Automated contact sync, appointment scheduling and marketing workflows through the GoHighLevel API.",
+        "Built BullMQ workers with Redis to process document uploads and send emails in the background, so users do not wait on slow tasks.",
+        "Automated token refresh, data sync and database cleanup with scheduled Node-Cron jobs.",
+        "Improved application speed with database indexing, pagination and lazy loading."
+      ],
+      "projectIds": ["stayshare-crm", "nse-trading-platform", "intellishare-website"]
+    },
+    {
+      "id": "freelance",
+      "company": "Freelance",
+      "companyUrl": null,
+      "role": "Freelance Full-Stack Developer",
+      "employmentType": "Project-based",
+      "location": null,
+      "workMode": "Remote",
+      "startDate": null,
+      "endDate": null,
+      "current": null,
+      "displayDate": null,
+      "summary": "Custom web applications and AI-powered solutions based on each client's business needs.",
+      "highlights": [
+        "Work directly with clients to define requirements, agree on scope and share regular progress updates.",
+        "Find the root cause of technical problems and deliver fixes that are simple to maintain.",
+        "Use Claude Code and OpenAI Codex in daily work for planning, coding, debugging and code review."
+      ],
+      "projectIds": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "ai-chatbot-platform",
+      "order": 1,
+      "featured": true,
+      "title": "Multi-Brand AI Chatbot Platform",
+      "tagline": "One platform where companies run an AI chatbot for each of their brands.",
+      "category": "AI SaaS",
+      "type": "Independent project",
+      "company": null,
+      "role": "Solo Full-Stack AI Engineer",
+      "year": 2026,
+      "problem": "Companies with several brands need separate chatbots that answer from each brand's own information, without losing control of data or AI costs.",
+      "solution": "A multi-tenant platform with a shared LLM layer, a RAG knowledge base, an embeddable website widget, a team inbox and cost limits for each company.",
+      "highlights": [
+        "Separate data, roles and permissions for every company and brand.",
+        "One LLM layer that connects 8 AI providers, so each chatbot can use its own model and API key.",
+        "OpenAI Chat Completions integration with chat history, token limits, timeouts and clear error handling.",
+        "RAG pipeline that reads websites, files and Q&A, and returns answers with their sources.",
+        "Auto Learn feature that reads a brand's website and drafts its knowledge base for review.",
+        "AI sales analysis that scores leads, detects buyer intent and sentiment, and drafts follow-up messages.",
+        "Redis job queue with scheduling, automatic retries, daily limits and recovery of lost jobs.",
+        "Embeddable website widget with a shared inbox, lead capture and handoff to a human agent.",
+        "Token and cost tracking, usage analytics and monthly limits for each company.",
+        "Prompt injection rules, removal of emails and phone numbers before sales analysis, and automated tests in CI."
+      ],
+      "metrics": [
+        { "value": "8", "label": "AI providers" }
+      ],
+      "aiProviders": ["OpenAI", "Anthropic Claude", "Google Gemini", "xAI Grok", "Mistral", "DeepSeek", "Groq", "Cohere"],
+      "techStack": ["NestJS", "React 19", "TypeScript", "MySQL", "Redis", "TypeORM", "Tailwind CSS", "AWS S3", "GitHub Actions"],
+      "links": { "live": null, "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    },
+    {
+      "id": "stayshare-crm",
+      "order": 2,
+      "featured": true,
+      "title": "StayShare CRM",
+      "tagline": "A hospitality CRM for leads, bookings and daily resort operations.",
+      "category": "CRM",
+      "type": "Company project",
+      "company": "Intellishare LLC",
+      "role": "Full-Stack Developer",
+      "year": null,
+      "problem": "Resort teams spent time on manual reports and repeated follow-up work.",
+      "solution": "A multi-tenant CRM with location-based access, live dashboards and automatic GoHighLevel sync.",
+      "highlights": [
+        "Multi-tenant CRM for leads, bookings and daily operations, with location-based access control.",
+        "Two-way GoHighLevel sync with fallback handling, so data stays correct when the external API fails.",
+        "Live sales dashboards for lead conversion and team KPIs.",
+        "One-click PDF and Excel report exports.",
+        "Library of 50+ reusable UI components."
+      ],
+      "metrics": [
+        { "value": "~80%", "label": "Less manual reporting time" },
+        { "value": "3+", "label": "Resort properties" },
+        { "value": "50+", "label": "Reusable UI components" }
+      ],
+      "techStack": ["React", "Node.js", "MySQL", "Sequelize", "GoHighLevel API", "Highcharts", "Material UI"],
+      "links": { "live": null, "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    },
+    {
+      "id": "nse-trading-platform",
+      "order": 3,
+      "featured": true,
+      "title": "NSE Trading Platform",
+      "tagline": "Live NSE option chain data, streamed in real time.",
+      "category": "FinTech",
+      "type": "Company project",
+      "company": "Intellishare LLC",
+      "role": "Full-Stack Developer",
+      "year": null,
+      "problem": "Users had to refresh the page by hand to see new market data.",
+      "solution": "A real-time market analysis tool that streams updates over WebSockets.",
+      "highlights": [
+        "Streams NSE option chain data with sub-second updates over WebSockets.",
+        "Scheduled data pipeline that runs during market hours (9:15 AM to 3:30 PM IST).",
+        "Weekly automatic cleanup of old data to keep the system fast."
+      ],
+      "metrics": [
+        { "value": "<1s", "label": "Live data refresh" }
+      ],
+      "techStack": ["React", "Node.js", "Socket.IO", "MySQL", "Sequelize"],
+      "links": { "live": null, "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    },
+    {
+      "id": "intellishare-website",
+      "order": 4,
+      "featured": true,
+      "title": "Intellishare Website",
+      "tagline": "A fast, responsive company website.",
+      "category": "Marketing Website",
+      "type": "Company project",
+      "company": "Intellishare LLC",
+      "role": "Full-Stack Developer",
+      "year": null,
+      "problem": "Large videos can slow a website down on weak devices and networks.",
+      "solution": "A responsive Next.js website that picks video quality based on device and connection speed.",
+      "highlights": [
+        "Responsive interface for desktop and mobile.",
+        "Improved Core Web Vitals with a custom hook that adapts video quality to device and network speed.",
+        "Docker and Docker Compose setup for repeatable deployments."
+      ],
+      "metrics": [],
+      "techStack": ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Docker"],
+      "links": { "live": "https://intellishare.ai/", "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    },
+    {
+      "id": "grokbot",
+      "order": 5,
+      "featured": false,
+      "title": "GrokBot AI Chatbot",
+      "tagline": "An AI chatbot with live streaming answers and no login.",
+      "category": "AI Chatbot",
+      "type": null,
+      "company": null,
+      "role": null,
+      "year": null,
+      "problem": null,
+      "solution": null,
+      "highlights": [
+        "Real-time token streaming with the Grok API and Vercel AI SDK.",
+        "Chat history restored across browser sessions without a login."
+      ],
+      "metrics": [],
+      "techStack": ["Next.js", "TypeScript", "Supabase (PostgreSQL)", "Grok API", "Vercel AI SDK"],
+      "links": { "live": null, "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    },
+    {
+      "id": "community-tree",
+      "order": 6,
+      "featured": false,
+      "title": "Community Tree",
+      "tagline": "A genealogy and community network platform with interactive family trees.",
+      "category": "Web Platform",
+      "type": null,
+      "company": null,
+      "role": null,
+      "year": null,
+      "problem": null,
+      "solution": null,
+      "highlights": [
+        "Soft deletion and automatic audit logs to prevent accidental data loss.",
+        "Closure Table data model for fast, interactive family tree views."
+      ],
+      "metrics": [],
+      "techStack": ["React", "Node.js", "Sequelize", "MySQL"],
+      "links": { "live": null, "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    },
+    {
+      "id": "orbixedge-crm",
+      "order": 7,
+      "featured": false,
+      "title": "orbixedge CRM",
+      "tagline": "Leads, orders, invoices and tasks in one place for service businesses.",
+      "category": "CRM",
+      "type": null,
+      "company": null,
+      "role": null,
+      "year": null,
+      "status": "Private preview",
+      "problem": null,
+      "solution": null,
+      "highlights": [
+        "Lead capture from Facebook and website forms, with assignment and tracking.",
+        "Orders, invoices, tasks and payments managed in one platform."
+      ],
+      "metrics": [],
+      "techStack": [],
+      "links": { "live": null, "github": null, "caseStudy": null },
+      "media": { "cover": null, "gallery": [], "video": null }
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (B.E.) in Software Engineering",
+      "institution": "Mehran University of Engineering and Technology",
+      "location": "Jamshoro, Pakistan",
+      "startYear": 2021,
+      "endYear": 2025,
+      "cgpa": { "value": 3.37, "scale": 4.0 },
+      "coursework": ["Data Structures and Algorithms", "Database Systems", "Web Engineering", "Software Architecture", "Computer Networks"]
+    }
+  ],
+  "certifications": [
+    { "title": "AWS Cloud Technical Essentials", "issuer": "Amazon Web Services via Coursera", "year": 2024, "type": "certification", "url": null },
+    { "title": "Hacktoberfest Participant", "issuer": "AWS Cloud Club, MUET", "year": 2024, "type": "activity", "url": null },
+    { "title": "JavaScript Frontend to Backend", "issuer": "Microsoft Learn Student Ambassador Event", "year": 2022, "type": "activity", "url": null }
+  ],
+  "testimonials": [],
+  "contactSection": {
+    "heading": "Have a project in mind?",
+    "text": "Tell me what you want to build. I am happy to talk about AI features, web platforms and automation.",
+    "cta": { "label": "Send me an email", "href": "mailto:kelash.raisal@gmail.com" }
+  },
+  "design": {
+    "status": "Suggestion only, to be decided when we build the site",
+    "style": "Simple, professional and clean, with smooth text and scroll animation",
+    "inspiration": [
+      { "name": "Clément Arzoumanian", "url": "https://arzoumanian.fr/", "idea": "Project list beside a large preview, with a theme switch" },
+      { "name": "Elliott Mangham", "url": "https://elliott.mangham.dev/", "idea": "Text revealed line by line" },
+      { "name": "Jesper Landberg", "url": "https://jesperlandberg.com/", "idea": "Curved 3D project slider" }
+    ],
+    "colors": { "accent": "#1F4E79" },
+    "featureIdeas": ["AI chat where visitors can ask about my work", "Dark and light theme switch", "Reduced motion support"]
+  }
+}
