@@ -10,6 +10,7 @@ import panelIntellishare from '@/content/screens/panel-intellishare.webp';
 import panelStayshare from '@/content/screens/panel-stayshare.webp';
 import stayshareContacts from '@/content/screens/stayshare-contacts.webp';
 import stayshareSales from '@/content/screens/stayshare-sales.webp';
+import { about } from './about';
 import type { Look, ProjectId, Screen, SiteData } from './types';
 
 /** The four projects in the gallery. A new one also needs a picture (lib/art.ts) and a demo (components/demos). */
@@ -60,6 +61,7 @@ export const site: SiteData = {
     title: s.prefix ? `About ${s.value}${s.suffix} ${s.label.toLowerCase()}` : s.label,
     proof: PROOF[s.value] ?? '',
   })),
+  about,
   contact: {
     heading: data.contactSection.heading,
     email: data.contact.email,

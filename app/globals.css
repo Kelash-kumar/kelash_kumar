@@ -12,7 +12,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .shell a,.shell button{pointer-events:auto}
 .site[data-open] .shell{opacity:0}
 header{display:flex;justify-content:space-between;gap:24px;align-items:center}
-.name{font-weight:700;font-size:20px;line-height:1.2}.name span{font-weight:400;font-size:17px;color:var(--dim);margin-left:10px}
+.name{font-weight:700;font-size:20px;line-height:1.2}.name b{font-weight:inherit}.name span{font-weight:400;font-size:17px;color:var(--dim);margin-left:10px}
 header nav{display:flex;gap:26px}header nav a{height:44px;display:flex;align-items:center;text-decoration:none;color:var(--dim)}
 header nav a:hover{color:#fff}header nav [aria-current]{color:#fff;box-shadow:inset 0 -2px var(--lamp)}
 main{display:flex;justify-content:space-between;align-items:end;gap:32px}
@@ -29,6 +29,32 @@ main{display:flex;justify-content:space-between;align-items:end;gap:32px}
 .index button::after{content:"";width:10px;height:10px;border-radius:9px;background:#ffffff4d;transition:width .4s var(--ease),background .4s}
 .index button:hover,.index [aria-current=true]{color:#fff}
 .index [aria-current=true]::after{width:46px;background:var(--lamp)}
+
+/* tour */
+.site[data-tour] .shell{opacity:0}.btn svg{margin-right:10px}
+.now div .btn+.btn{margin-left:-8px}
+.tour{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+.tour-top,.tour-bottom{background:#000;padding-inline:var(--gut);pointer-events:auto}
+.tour-top{height:64px;display:flex;align-items:center;justify-content:flex-end;animation:bar-top .6s var(--ease)}
+.tour-top button{min-height:44px;color:var(--dim)}.tour-top button:hover{color:#fff}
+.tour-bottom{position:relative;min-height:150px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 32px;padding-block:20px 26px;animation:bar-bottom .6s var(--ease)}
+.tour-text{animation:up .5s var(--ease) both}.tour-text h1{font-size:clamp(26px,3vw,42px);font-weight:600;letter-spacing:-.025em;line-height:1.08}.tour-text p{color:var(--dim);margin-top:6px}
+.tour-clock{position:absolute;left:0;bottom:0;width:100%;height:4px;background:var(--lamp);transform-origin:0 0;transform:scaleX(var(--to));animation:clock linear both}
+@keyframes clock{from{transform:scaleX(var(--from))}}
+@keyframes bar-top{from{transform:translateY(-100%)}}@keyframes bar-bottom{from{transform:translateY(100%)}}
+/* contact */
+.hello input{pointer-events:auto;width:min(340px,100%);height:52px;margin-bottom:14px;padding:0;font:inherit;font-size:22px;color:#fff;background:none;border:0;border-bottom:2px solid var(--lamp);border-radius:0;outline-offset:6px}
+.hello input::placeholder{color:var(--dim);opacity:1}
+
+/* about */
+.now:has(.picks){max-width:900px}
+.picks{display:grid;gap:10px}
+.now .groups{gap:2px 22px}.groups button{min-height:36px;color:var(--dim);white-space:nowrap}
+.groups button:hover{color:#fff}.groups [aria-pressed=true]{color:#fff;box-shadow:inset 0 -2px var(--lamp)}
+.now .chips{gap:8px}
+.chips button{min-height:44px;padding:0 17px;border-radius:99px;white-space:nowrap;background:color-mix(in srgb,var(--room),#fff 14%);transition:background .25s,color .25s,transform .25s var(--ease)}
+.chips button:hover{background:color-mix(in srgb,var(--room),#fff 26%);transform:translateY(-2px)}
+.chips [aria-pressed=true],.chips [aria-pressed=true]:hover{background:var(--lamp);color:#0b0b0d;font-weight:600}
 
 .sheet{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:var(--room);color:#fff;overflow-y:auto}
 .sheet::backdrop{background:none}
@@ -100,7 +126,9 @@ input[type=range]{width:100%;height:44px;accent-color:var(--sig);margin:0}
   main{flex-direction:column;align-items:start;gap:10px}
   .index{display:flex;order:-1;margin-left:-14px}.index button{width:44px;height:44px;justify-content:center;font-size:0;gap:0}.index [aria-current=true]::after{width:30px}
   .name{white-space:nowrap;font-size:18px}.name span{display:none}header{gap:12px}header nav{gap:14px;font-size:16px}
+  .now,.picks{width:100%}.now .groups,.now .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--gut)*-1);padding:2px var(--gut)}.groups button{min-height:44px;flex:none}.chips button{flex:none}
 }
+@media(max-width:480px){.name b{display:none}}
 @media(max-width:560px){.sync{grid-template-columns:minmax(0,1fr)!important}.pipe{display:flex;gap:12px;align-items:center}.pipe i{flex:1;margin:0!important}}
 @media(max-height:600px){.now p{display:none}.now h1{margin-bottom:12px}.index button{min-height:30px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

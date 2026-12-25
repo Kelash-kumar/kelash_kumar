@@ -1,4 +1,4 @@
-export type Mode = 'work' | 'experience' | 'contact';
+export type Mode = 'work' | 'experience' | 'about' | 'contact';
 
 export type ProjectId = 'ai-chatbot-platform' | 'stayshare-crm' | 'nse-trading-platform' | 'intellishare-website';
 
@@ -39,10 +39,27 @@ export interface Stat {
   proof: string;
 }
 
+/** One button in the About section: pressing it changes the text and what the dots spell. */
+export interface Pick {
+  label: string;
+  word: string;
+  title: string;
+  text: string;
+  link: { label: string; href: string } | null;
+}
+
+export interface AboutStep {
+  /** Name in the picker on the right. */
+  short: string;
+  /** More than one group shows a row of group names above the buttons. */
+  groups: { name: string; picks: Pick[] }[];
+}
+
 export interface SiteData {
   name: string;
   title: string;
   projects: Project[];
   stats: Stat[];
+  about: AboutStep[];
   contact: { heading: string; email: string; phone: { display: string; href: string } | null; links: { name: string; url: string }[] };
 }

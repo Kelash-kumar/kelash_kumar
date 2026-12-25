@@ -11,6 +11,8 @@ export interface GalleryState {
   lamp: string;
   /** A project is open: the camera is inside the front panel. */
   open: boolean;
+  /** Film shots: how far the camera moves in, from 0 (the whole room) to 1 (inside the panel). */
+  closeUp: number;
 }
 
 interface Options {
@@ -163,6 +165,7 @@ export function createGallery({ canvas, projects, fontFamily, calm, state: initi
   function measure(word: string) {
     const known = letters.get(word);
     if (known) return known;
+    if (letters.size > 150) letters.clear(); // visitors can type their own words
     const el = document.createElement('canvas');
     const ctx = el.getContext('2d', { willReadFrequently: true })!;
     const font = `700 200px ${fontFamily}`;
@@ -197,9 +200,9 @@ export function createGallery({ canvas, projects, fontFamily, calm, state: initi
     const backW = viewW * far, backH = viewH * far;
     const top = viewH * (0.5 - HEADER_PX / height), edge = PANEL_Y + PANEL_H / 2;
     const maxW = backW * (alone ? 0.84 : portrait ? 0.9 : 0.66);
-    const maxH = alone ? backH * 0.5 : clamp((top - edge) * far, 0.5, 2.2);
+    const maxH = alone ? backH * (state.mode === 'about' ? 0.32 : 0.5) : clamp((top - edge) * far, 0.5, 2.2);
     const scale = Math.min(maxW / w, maxH / h);
-    const y0 = alone ? backH * 0.1 : portrait ? edge * far + (h * scale) / 2 + 0.35 : ((edge + top) * far) / 2 - 0.06;
+    const y0 = alone ? backH * (state.mode === 'about' ? 0.2 : 0.1) : portrait ? edge * far + (h * scale) / 2 + 0.35 : ((edge + top) * far) / 2 - 0.06;
     for (let i = 0; i < count; i++) {
       const j = i * 3, p = points[i];
       goal[j] = p ? p[0] * scale : spread(backW * 1.5);
@@ -274,6 +277,18 @@ export function createGallery({ canvas, projects, fontFamily, calm, state: initi
     target = drag.from - (((e.clientX - drag.x) / width) * viewW / STEP) * 1.35;
     onTravel(Math.round(target));
   }, { signal });
+  /** Blows the word apart around the pointer; the springs bring every dot home. */
+  function burst() {
+    if (!mouse || calm) return;
+    for (let i = 0; i < count; i++) {
+      const j = i * 3, dx = at[j] - mouse.x, dy = at[j + 1] - mouse.y, near = Math.hypot(dx, dy) || 0.01;
+      if (near > 4) continue;
+      const force = 0.34 * (1 - near / 4) * (0.5 + Math.random());
+      speed[j] += (dx / near) * force;
+      speed[j + 1] += (dy / near) * force;
+      speed[j + 2] += force * 0.8 * Math.random();
+    }
+  }
   const release = (e: PointerEvent) => {
     if (!drag) return;
     const d = drag;
@@ -291,12 +306,17 @@ export function createGallery({ canvas, projects, fontFamily, calm, state: initi
       const hit = nearestPanel(e.clientX);
       if (hit === Math.round(target)) onOpen();
       else onTravel(hit);
-    } else if (state.mode === 'experience') onTravel(Math.round(target) + 1);
+    } else {
+      trackMouse(e);
+      burst();
+    }
   };
   canvas.addEventListener('pointerup', release, { signal });
   canvas.addEventListener('pointercancel', release, { signal });
   canvas.addEventListener('pointerleave', () => { mouse = null; }, { signal });
-  canvas.addEventListener('wheel', e => {
+  // On the whole page, so scrolling also works while the mouse is over text or buttons.
+  (canvas.parentElement ?? canvas).addEventListener('wheel', e => {
+    if (state.open || e.ctrlKey) return; // an open project scrolls by itself, and Ctrl zooms
     e.preventDefault();
     const amount = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * (e.deltaMode ? 30 : 1);
     const size = Math.abs(amount), now = e.timeStamp;
@@ -358,7 +378,8 @@ export function createGallery({ canvas, projects, fontFamily, calm, state: initi
     const before = pos;
     pos += (target - pos) * ease(dt, 6.5);
     momentum += (((pos - before) / Math.max(dt, 0.008)) * 0.11 - momentum) * ease(dt, 9);
-    zoom += ((state.open ? 1 : 0) - zoom) * ease(dt, 7);
+    const closeUp = state.closeUp * (width < height ? 0.3 : 1); // on a phone the panel already fills the width
+    zoom += ((state.open ? 1 : closeUp) - zoom) * ease(dt, state.open || !state.closeUp ? 7 : 1.1);
     if (state.open && zoom > 0.985) zoom = 1;
     down += ((state.mode === 'work' ? 0 : 1) - down) * ease(dt, 4);
     room.lerp(wanted.set(state.room), ease(dt, 4));

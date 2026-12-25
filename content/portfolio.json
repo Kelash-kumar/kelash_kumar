@@ -54,6 +54,19 @@
       "I am a Full-Stack AI Engineer with 2+ years of full-time remote experience at a US company, building CRM systems, real-time dashboards and web platforms with React, Next.js, Node.js and TypeScript.",
       "I designed and built a multi-brand AI chatbot platform on my own. It covers LLM integration across 8 providers, retrieval-augmented generation (RAG), AI lead scoring, human handoff and usage cost control.",
       "I am comfortable owning a product from database design to deployment."
+    ],
+    "story": [
+      { "label": "Now", "word": "KELASH", "title": "I build AI products that work in real businesses.", "text": "Full-Stack AI Engineer from Karachi, Pakistan. I take a product from database design to deployment.", "projectId": null },
+      { "label": "2026", "word": "2026", "title": "Built my own AI chatbot platform", "text": "Eight AI providers, answers with sources, and a team inbox. Designed and built alone.", "projectId": "ai-chatbot-platform" },
+      { "label": "2025", "word": "2025", "title": "Finished my engineering degree", "text": "Bachelor of Engineering in Software Engineering, Mehran University of Engineering and Technology.", "projectId": null },
+      { "label": "2024", "word": "2024", "title": "Joined a US company, fully remote", "text": "Intellishare LLC. I built a CRM, a trading platform and the company website.", "projectId": "stayshare-crm" },
+      { "label": "2021", "word": "2021", "title": "Started software engineering", "text": "First year at Mehran University in Jamshoro, Pakistan.", "projectId": null }
+    ],
+    "openTo": [
+      { "label": "Open source", "word": "OPEN", "title": "Need help on an open source project?", "text": "Send me the repo and an issue. I can help with TypeScript, React, Node.js and AI features.", "subject": "Open source project" },
+      { "label": "Hackathons", "word": "HACK", "title": "Looking for a hackathon teammate?", "text": "I can cover the AI, the backend and the interface.", "subject": "Hackathon team" },
+      { "label": "Events", "word": "EVENTS", "title": "Running a tech event or community?", "text": "I am happy to take part, help out or join your team.", "subject": "Event or community" },
+      { "label": "Work", "word": "HIRE", "title": "Have a product to build?", "text": "I am available for companies and individual clients, remotely.", "subject": "Work with you" }
     ]
   },
   "stats": [
@@ -63,10 +76,10 @@
     { "value": 50, "suffix": "+", "label": "Reusable UI components built" }
   ],
   "services": [
-    { "title": "AI Chatbots and RAG", "description": "Chatbots that answer from your own website, files and Q&A, and show their sources." },
-    { "title": "LLM Integration", "description": "OpenAI, Claude, Gemini and other models connected to your product, with cost tracking and limits." },
-    { "title": "Full-Stack Web Apps", "description": "CRMs, dashboards and SaaS platforms built with React, Next.js, Node.js and NestJS." },
-    { "title": "Automation and Integrations", "description": "Third-party API sync, background jobs, and automated emails and reports." }
+    { "title": "AI Chatbots and RAG", "word": "CHATBOTS", "projectId": "ai-chatbot-platform", "description": "Chatbots that answer from your own website, files and Q&A, and show their sources." },
+    { "title": "LLM Integration", "word": "LLM", "projectId": "ai-chatbot-platform", "description": "OpenAI, Claude, Gemini and other models connected to your product, with cost tracking and limits." },
+    { "title": "Full-Stack Web Apps", "word": "FULL STACK", "projectId": "stayshare-crm", "description": "CRMs, dashboards and SaaS platforms built with React, Next.js, Node.js and NestJS." },
+    { "title": "Automation and Integrations", "word": "AUTOMATE", "projectId": "stayshare-crm", "description": "Third-party API sync, background jobs, and automated emails and reports." }
   ],
   "skills": [
     { "category": "AI Engineering", "featured": true, "items": ["OpenAI API Integration", "LLM Integration", "RAG", "Knowledge Base Pipelines", "Text Chunking", "Prompt Engineering", "Structured Output Validation", "Prompt Injection Defense", "Token and Cost Tracking"] },
